@@ -1,0 +1,40 @@
+2025-12-22 17:25:46.3626 Info Library Management API started successfully
+2025-12-22 17:25:46.6677 Info Now listening on: https://localhost:7213
+2025-12-22 17:25:46.6694 Info Now listening on: http://localhost:5048
+2025-12-22 17:25:46.8742 Info Application started. Press Ctrl+C to shut down.
+2025-12-22 17:25:46.8742 Info Hosting environment: Development
+2025-12-22 17:25:46.8742 Info Content root path: D:\Repos\LibraryManagementAPI\LibraryManagementAPI
+2025-12-22 17:25:47.9315 Info Request starting HTTP/2 GET https://localhost:7213/_vs/browserLink - - -
+2025-12-22 17:25:47.9315 Info Request starting HTTP/2 GET https://localhost:7213/_framework/aspnetcore-browser-refresh.js - - -
+2025-12-22 17:25:48.0077 Info Request finished HTTP/2 GET https://localhost:7213/_framework/aspnetcore-browser-refresh.js - 200 16524 application/javascript;+charset=utf-8 90.7940ms
+2025-12-22 17:25:48.1852 Info Request finished HTTP/2 GET https://localhost:7213/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 274.9710ms
+2025-12-22 17:25:48.2274 Info Request starting HTTP/2 GET https://localhost:7213/swagger/v1/swagger.json - - -
+2025-12-22 17:25:48.3067 Info Request finished HTTP/2 GET https://localhost:7213/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 79.4065ms
+2025-12-22 17:33:31.2789 Info Request starting HTTP/2 GET https://localhost:7213/api/Book/GetAllBook - - -
+2025-12-22 17:33:31.3314 Info Executing endpoint 'LibraryManagementAPI.Controllers.BookController.Get (LibraryManagementAPI)'
+2025-12-22 17:33:31.3787 Info Route matched with {action = "Get", controller = "Book"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Get() on controller LibraryManagementAPI.Controllers.BookController (LibraryManagementAPI).
+2025-12-22 17:33:32.8954 Info Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[LibraryManagementAPI.Model.BookModel, LibraryManagementAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-22 17:33:32.9351 Info Executed action LibraryManagementAPI.Controllers.BookController.Get (LibraryManagementAPI) in 1543.7956ms
+2025-12-22 17:33:32.9351 Info Executed endpoint 'LibraryManagementAPI.Controllers.BookController.Get (LibraryManagementAPI)'
+2025-12-22 17:33:32.9356 Info Request finished HTTP/2 GET https://localhost:7213/api/Book/GetAllBook - 200 - application/json;+charset=utf-8 1657.3268ms
+2025-12-23 11:06:06.6830 Info Library Management API started successfully
+2025-12-23 11:06:07.0320 Info Now listening on: https://localhost:7213
+2025-12-23 11:06:07.0343 Info Now listening on: http://localhost:5048
+2025-12-23 11:06:07.2564 Info Application started. Press Ctrl+C to shut down.
+2025-12-23 11:06:07.2564 Info Hosting environment: Development
+2025-12-23 11:06:07.2564 Info Content root path: D:\Repos\LibraryManagementAPI\LibraryManagementAPI
+2025-12-23 11:06:07.8602 Info Request starting HTTP/2 GET https://localhost:7213/_vs/browserLink - - -
+2025-12-23 11:06:07.8602 Info Request starting HTTP/2 GET https://localhost:7213/_framework/aspnetcore-browser-refresh.js - - -
+2025-12-23 11:06:07.9114 Info Request finished HTTP/2 GET https://localhost:7213/_framework/aspnetcore-browser-refresh.js - 200 16524 application/javascript;+charset=utf-8 67.3775ms
+2025-12-23 11:06:08.2652 Info Request finished HTTP/2 GET https://localhost:7213/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 425.6534ms
+2025-12-23 11:06:08.3172 Info Request starting HTTP/2 GET https://localhost:7213/swagger/v1/swagger.json - - -
+2025-12-23 11:06:08.4927 Info Request finished HTTP/2 GET https://localhost:7213/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 175.5642ms
+2025-12-23 11:06:40.6816 Info Request starting HTTP/2 GET https://localhost:7213/api/Book/GetAllBook - - -
+2025-12-23 11:06:40.7362 Info Request received: GET /api/Book/GetAllBook
+2025-12-23 11:06:40.7362 Info Executing endpoint 'LibraryManagementAPI.Controllers.BookController.Get (LibraryManagementAPI)'
+2025-12-23 11:06:40.7711 Info Route matched with {action = "Get", controller = "Book"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Get() on controller LibraryManagementAPI.Controllers.BookController (LibraryManagementAPI).
+2025-12-23 11:06:43.7164 Info Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[LibraryManagementAPI.Model.BookModel, LibraryManagementAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-23 11:06:43.7704 Info Executed action LibraryManagementAPI.Controllers.BookController.Get (LibraryManagementAPI) in 2985.8925ms
+2025-12-23 11:06:43.7704 Info Executed endpoint 'LibraryManagementAPI.Controllers.BookController.Get (LibraryManagementAPI)'
+2025-12-23 11:06:43.7704 Info Response sent with status code: 200
+2025-12-23 11:06:43.7704 Info Request finished HTTP/2 GET https://localhost:7213/api/Book/GetAllBook - 200 - application/json;+charset=utf-8 3089.5746ms
